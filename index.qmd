@@ -4,10 +4,10 @@ title: "Workshop On Data Analysis"
 description: |
   Join us for an in-depth workshop on data analysis techniques and tools. \
   This workshop is designed for researchers and professionals looking to enhance their data analysis skills.
-date-range: "10-15 June 2025"
+date-range: "10-15 June 2027"
 location: "Uppsala, Sweden"
 info: "www.website.com/workshop"
-deadline: "03 May 2025"
+deadline: "03 May 2027"
 content: |
   ### Workshop Overview
 
@@ -18,17 +18,20 @@ content: |
   This workshop is ideal for researchers, data scientists, and professionals in related fields who want to improve their data analysis capabilities.
 bg-image:
   path: "www/backgrounds/dna.jpg"
-banner-image:
-  path: "www/banners/specky.jpg"
-banner-height: 5cm
+banner-height: 40mm
+art-image:
+  path: "www/artwork/dna.png"
+art-height: 55mm
 logo-image:
   path: "www/logos/nbis.svg"
-logo-height: 1cm
+logo-height: 10mm
 footer-left: "2026 • NBIS"
 footer-right: "education@nbis.se"
+font: "Lato"
 font-size: 13pt
-color-text: "#1D293D"
-color-info: "#E9F2D1"
+text-color: "#1D293D"
+info-color: "#E9F2D1"
+accent-color: "#4C6B12"
 format:
   nbis-flyer-typst:
     keep-typ: false

@@ -3,4 +3,7 @@ format:
   nbis-flyer-typst:
     keep-typ: false
     font-paths: fonts
+  nbis-flyer-cards-typst:
+    keep-typ: false
+    font-paths: fonts
 ---
