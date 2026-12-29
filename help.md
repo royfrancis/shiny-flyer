@@ -5,9 +5,12 @@ Simple text formatting is supported in text input fields.
 |`**text**`               | bold        |
 |`*text*`                 | italic      |
 |`***text***`             | bold+italic |
-|`H~2~0`                  | subscript   |
+|<code>H&#126;2&#126;O</code> | subscript |
 |`mc^2^`                  | superscript |
-|`code`               | inline code |
+|`` `code` ``             | inline code |
 |`<https://bla.com>`      | link        |
 |`[bla](https://bla.com)` | named link  |
-|`\`                      | soft break  |
+|`\`                      | line break  |
+|`$x^2$`                  | formula     |
+|`\$`                     | dollar sign, use it if a text has more than one |
+|`## Heading`             | new section, sections are placed in two columns |
